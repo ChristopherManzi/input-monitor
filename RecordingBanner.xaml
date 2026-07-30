@@ -1,0 +1,33 @@
+<Window x:Class="InputMonitor.RecordingBanner"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Recording active"
+        SizeToContent="WidthAndHeight"
+        WindowStyle="None" ResizeMode="NoResize" AllowsTransparency="True"
+        Background="Transparent" Topmost="True" ShowInTaskbar="False"
+        Focusable="False" IsHitTestVisible="False"
+        FontFamily="Segoe UI" UseLayoutRounding="True">
+
+  <Border CornerRadius="0,0,12,12" Padding="18,7"
+          BorderBrush="#FFFF3B30" BorderThickness="0,0,0,2">
+    <Border.Background>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#F2B00020" Offset="0" />
+        <GradientStop Color="#F2E00030" Offset="0.5" />
+        <GradientStop Color="#F2B00020" Offset="1" />
+      </LinearGradientBrush>
+    </Border.Background>
+    <Border.Effect>
+      <DropShadowEffect BlurRadius="18" ShadowDepth="0" Color="#FFFF0000" Opacity="0.7" />
+    </Border.Effect>
+
+    <StackPanel Orientation="Horizontal">
+      <Ellipse x:Name="RecDot" Width="12" Height="12" Fill="White" VerticalAlignment="Center" />
+      <TextBlock Text="INPUT IS BEING RECORDED" Margin="11,0,0,0"
+                 FontSize="14" FontWeight="Bold" Foreground="White"
+                 VerticalAlignment="Center" />
+      <TextBlock x:Name="TargetText" Margin="14,0,0,0"
+                 FontSize="11" Foreground="#FFFFD0D0" VerticalAlignment="Center" />
+    </StackPanel>
+  </Border>
+</Window>
