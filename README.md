@@ -103,4 +103,4 @@ Instead of normal input events, the program uses the Win32 Raw Input API:
 
 ## License
 
-Copyright © Christopher Manzi 2026. All rights reserved.
+Free for personal and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires a separate paid license from Christopher Manzi; see [Commercial licensing](COMMERCIAL-LICENSE.md).
